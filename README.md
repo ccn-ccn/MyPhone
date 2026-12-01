@@ -41,7 +41,7 @@ MyPhone treats the application layer as permanently compromised. Wallet keys, bi
 | **Hypervisor isolation**    | seL4 as Type-1 hypervisor                | Security compartments (wallet, biometrics, crypto) provably isolated from the Linux VM.   |
 | **No baseband**             | No integrated modem in v1                | Entire baseband attack surface eliminated. All voice over SIP/Matrix on Wi-Fi.            |
 | **3-Factor Authentication** | Face + fingerprint + pin                 | All three factors verified inside the SPU. Nothing passes through the OS.                 |
-| **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |
+<!--| **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |-->
 
 ---
 
@@ -135,7 +135,9 @@ A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
 | **DNS**          | Plaintext                          | DNS-over-HTTPS + Encrypted Client Hello                           |
 | **WebRTC**       | IP leak risk                       | IP leak prevention enforced                                       |
 | **Tracking**     | Extensive                          | Certificate pinning · HTTPS-only · no autoplay · no link previews |
-| **Breach scope** | Full OS access                     | Isolated in Linux VM · wallet and biometrics unreachable          |
+| **Breach scope** | Full OS access                     | Isolated in Linux VM · biometrics unreachable                     |
+| **MyPay**        | ---------                          | Secured by Linux VM                                               |
+
 
 ---
 
