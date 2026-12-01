@@ -56,9 +56,6 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 [ You      ] "Send an encrypted message to Alex."
 [ MyPhone  ] Routes via Matrix E2EE → green lock confirmed.
 
-[ You      ] "Transfer funds to my hot wallet."
-[ MyPhone  ] Vault mode → 3FA required → signs offline → broadcasts on confirmation.
-
 [ You      ] "Invite Jordan to play."
 [ MyPhone  ] Sends Netplay session link via Matrix E2EE → Jordan's device auto-connects.
 ```
