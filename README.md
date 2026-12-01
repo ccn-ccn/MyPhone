@@ -23,7 +23,7 @@ The seL4 microkernel at the core of MyPhone carries a mathematical proof of memo
 
 ```
 🌐 Global Compatibility  |   🧠 Agent Orchestrator (Muse, Astra, Opus, Sonar, Gemini)
-📵 Offline-First         |   ₿  Quantum-Resilient Crypto Custody
+📵 Offline-First         |   📡  Navigate anywhere with GPS + preloaded vector tiles
 🛠️ Repairable Design     |   📞 Encrypted Wi-Fi Calling & Messaging
 🆓 No Telemetry          |   🛡️ State-of-the-Art Threat Resistance
 ```
@@ -90,7 +90,6 @@ Lost your device? Recovery uses Shamir's Secret Sharing (default 3-of-5). Shares
 
 ```
 📶  Download maps over Wi-Fi before you go
-📡  Navigate anywhere with GPS + preloaded vector tiles
 🗺️  Full offline routing via Valhalla — no cell signal needed
 🔄  Intelligent prefetch of regions around frequent destinations
 ```
