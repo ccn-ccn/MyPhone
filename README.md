@@ -62,7 +62,7 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 [ You      ] "Invite Jordan to play."
 [ MyPhone  ] Sends Netplay session link via Matrix E2EE → Jordan's device auto-connects.
 ```
-
+<!--
 ---
 
 ## MyWallet
@@ -83,7 +83,7 @@ MyWallet uses a Cold Vault / Hot Wallet architecture where your public key is ne
 ### Social Recovery
 
 Lost your device? Recovery uses Shamir's Secret Sharing (default 3-of-5). Shares are exported to trusted parties, each encrypted with their own ML-KEM-1024 public key. Recovery requires three shares plus a 90-day timelock — giving the legitimate owner a full window to detect and cancel any unauthorised recovery attempt.
-
+-->
 ---
 
 ## Offline-First Navigation
