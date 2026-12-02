@@ -1,11 +1,12 @@
+<img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/87e7d338-8c9a-4fe8-bf89-fdcfe423895d" />
 # MyPhone
 
 **The world's first voice-orchestrated agentic smartphone.**
 
 MyPhone is a security-first mobile computing platform built from the ground up on a formally verified microkernel. It is designed to resist advanced threats while remaining genuinely usable as a daily driver.
 
+<img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/2d9c950e-16c6-4364-aa2e-2549f5f63be4" />
 <!--<img width="1024" height="1024" alt="MyPhone" src="https://github.com/user-attachments/assets/94af0190-ab6d-4d56-bf38-d8abbd813f31" />-->
-<img width="1672" height="941" alt="MyOS" src="https://github.com/user-attachments/assets/f2c892a2-7399-437c-8163-684402190952" />
 
 
 ---
