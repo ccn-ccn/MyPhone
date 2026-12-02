@@ -130,9 +130,9 @@ MyPhone uses your Wi-Fi connection for all calls and messages. No carrier requir
 
 ## MyWallet
 
-A hardware-isolated, self-custody Bitcoin vault designed to protect your wealth against advanced threats.
+A hardware-isolated, self-custody crypto vault designed to protect your wealth against advanced threats.
 
-MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
+MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin and crypto holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
 
 ### How It Works
 
