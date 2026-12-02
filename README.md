@@ -7,8 +7,6 @@ MyPhone is a security-first mobile computing platform built from the ground up o
 <img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/2d9c950e-16c6-4364-aa2e-2549f5f63be4" />
 <!--<img width="1024" height="1024" alt="MyPhone" src="https://github.com/user-attachments/assets/94af0190-ab6d-4d56-bf38-d8abbd813f31" />-->
 
----
-
 ## Why MyPhone Exists
 
 Every other smartphone is built on tens of millions of lines of code that cannot be audited, formally verified, or meaningfully secured. MyPhone starts over.
@@ -21,15 +19,12 @@ From zero to practical invulnerability.
 
 The seL4 microkernel at the core of MyPhone carries a mathematical proof of memory isolation and access control. Security-critical services run in isolated compartments that a compromised application layer cannot reach.
 
-
 ```
 🌐 Global Compatibility  |   🧠 Agent Orchestrator (Muse, Astra, Opus, Sonar, Gemini)
 📵 Offline-First         |   📡 Navigate anywhere with GPS + preloaded vector tiles
 🛠️ Repairable Design     |   📞 Encrypted Wi-Fi Calling & Messaging
 🆓 No Telemetry          |   🛡️ State-of-the-Art Threat Resistance
 ```
-
----
 
 ## Security Architecture
 
@@ -43,8 +38,6 @@ MyPhone treats the application layer as permanently compromised. Biometric templ
 | **No baseband**             | No integrated modem in v1                | Entire baseband attack surface eliminated. All voice over SIP/Matrix on Wi-Fi.            |
 | **3-Factor Authentication** | Face + fingerprint + pin                 | All three factors verified inside the SPU. Nothing passes through the OS.                 |
 <!--| **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |-->
-
----
 
 ## Voice Orchestration
 
@@ -70,8 +63,6 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 ```
 
 OpenStreetMap vector tiles. No tracking. No location data sent to any server. Your maps, on your device, forever.
-<!--
----
 
 ## Media Center
 
@@ -83,9 +74,6 @@ A unified offline library covering every media type in a single voice-searchable
 | 🎬 | **Video Player**    | Hardware-decoded video. Subtitles, A-B repeat, picture-in-picture, chapter navigation.                         |
 | 🖼️ | **Photo Gallery**   | Timeline view, RAW editing, EXIF strip on share, secure delete.                                                |
 | 📄 | **Document Viewer** | PDF, EPUB, MOBI, Markdown, code files. Full-text search across your entire library.                            |
-
----
-
 
 ## Gaming
 
@@ -99,7 +87,7 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 
 <img width="1536" height="1024" alt="controller_layout" src="https://github.com/user-attachments/assets/8c21d736-5842-45ba-be43-a96ce426fcab" />
 <img width="1536" height="1024" alt="controller_layout_2" src="https://github.com/user-attachments/assets/230d445e-59eb-4628-91b7-df7c12291588" />
-
+<!--
 ---
 -->
 
@@ -123,8 +111,6 @@ A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
 | **Tracking**     | Extensive                          | Certificate pinning · HTTPS-only · no autoplay · no link previews |
 | **Breach scope** | Full OS access                     | Isolated in Linux VM · biometrics unreachable                     |
 | **MyPay**        | ---------                          | Secured by Linux VM                                               |
-
----
 
 <img width="1536" height="1024" alt="0MYWALLET" src="https://github.com/user-attachments/assets/fae86c48-1b5b-4ef1-8647-c7f026b243a3" />
 
