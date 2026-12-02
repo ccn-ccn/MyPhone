@@ -128,11 +128,11 @@ MyPhone uses your Wi-Fi connection for all calls and messages. No carrier requir
 - **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
 - **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
 
-## MyWallet (MyPay)
+## MyWallet + MyPay
 
 A hardware-isolated, self-custody crypto vault designed to protect your wealth against advanced threats.
 
-MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin and crypto holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
+MyWallet uses a **Cold Vault / Hot Wallet** architecture. MyWallet protects your long-term Bitcoin and crypto holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
 
 ### How It Works
 
