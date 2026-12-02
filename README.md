@@ -61,8 +61,6 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 [ MyPhone  ] Sends Netplay session link via Matrix E2EE → Jordan's device auto-connects.
 ```
 
----
-
 ## Offline-First Navigation
 
 ```
@@ -111,8 +109,6 @@ MyPhone uses your Wi-Fi connection for all calls and messages. No carrier requir
 
 - **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
 - **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
-
----
 
 ## Secure Browser
 
