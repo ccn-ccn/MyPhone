@@ -68,7 +68,7 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 
 The only Bitcoin custody system built into a smartphone that treats the OS as an adversary.
 
-MyWallet uses a Cold Vault / Hot Wallet architecture where your public key is never exposed on-chain while funds are at rest. 
+MyWallet uses a Cold Vault / Hot Wallet (MyPay) architecture where your public key is never exposed on-chain while funds are at rest. 
 
 ### How it works
 
