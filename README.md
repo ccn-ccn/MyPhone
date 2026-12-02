@@ -66,24 +66,40 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 
 ## MyWallet
 
-The only Bitcoin custody system built into a smartphone that treats the OS as an adversary.
+A hardware-isolated, self-custody Bitcoin vault designed to protect your wealth against advanced AI-driven threats and emerging quantum computing risks — even when the operating system is compromised.
 
-MyWallet uses a Cold Vault / Hot Wallet (MyPay) architecture where your public key is never exposed on-chain while funds are at rest. 
+MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
 
-### How it works
+### How It Works
 
-- **Hash-Locked Vaults** — Funds rest behind hashed public keys. The raw public key is never on-chain until a spend is in motion.
-- **One-Time Sweep Keys** — Every spend moves to a fresh address. No address reuse, ever.
-- **Minimal Exposure Window** — Public keys exist on-chain only while funds are already moving (~10 minutes).
-- **Post-Quantum Recovery** — ML-KEM-1024 + ML-DSA-87 recovery path via the OPTIGA TPM. Hash-based SPHINCS+-256f for long-term recovery keys.
-- **Offline Signing** — Vault mode disables all radios. Transactions are prepared air-gapped and broadcast only when you choose.
-- **Tamper-Proof** — Transaction signing happens inside the Qualcomm SPU, isolated from the OS by seL4's mathematical proof. A fully compromised OS cannot authorise a spend.
+- **Hash-Protected Vaults** — Bitcoin rests behind hashed public keys using fresh native SegWit addresses, minimizing unnecessary public-key exposure.
+- **One-Time Keys** — Fresh receiving and change addresses prevent address reuse and minimize exposure to future quantum attacks.
+- **Quantum Defense** — ML-KEM-1024, ML-DSA-87 and SLH-DSA-256f protect supporting recovery and authentication systems, with a migration path to future Bitcoin-native quantum-resistant cryptography.
+- **Hardware-Isolated Signing** — The Qualcomm SPU, Infineon OPTIGA TPM and seL4 security architecture are designed to isolate private keys and transaction authorization from the untrusted operating system.
+- **Offline Signing** — Vault mode disables network connectivity through trusted hardware controls. Transactions are independently verified and signed offline, then broadcast only when authorized. Dedicated air-gapped signing is also supported as a design target.
+- **Three-Factor Authorization** — Face recognition, fingerprint and PIN through a trusted display and input path. No application, remote service or AI agent can independently authorize a spend.
+- **Tamper Resistance** — Verified boot, hardware-backed key protection, signed firmware, rollback protection and independent transaction verification.
+- **AI Isolation** — AI agents may prepare transaction proposals but have no access to private keys, recovery secrets or signing authority.
 
-### Social Recovery
+### MyPay Black Integration
 
-Lost your device? Recovery uses Shamir's Secret Sharing (default 3-of-5). Shares are exported to trusted parties, each encrypted with their own ML-KEM-1024 public key. Recovery requires three shares plus a 90-day timelock — giving the legitimate owner a full window to detect and cancel any unauthorised recovery attempt.
+The physical MyPay Black card features a secure QR or Data Matrix recipient credential, bridging cold Bitcoin storage and everyday spending.
 
----
+Scan the card, verify a fresh MyPay funding request, authorize the amount and sign inside MyWallet's offline vault. The signed transaction is subsequently broadcast to the Bitcoin network, with MyPay credited following the required confirmations.
+
+The card contains no private keys, recovery secrets or spending authority. Copying its barcode cannot authorize a transaction.
+
+### Social Recovery & Inheritance
+
+Lost your device? Optional social recovery uses Shamir's Secret Sharing (default 3-of-5), with individual shares protected using ML-KEM-1024 encryption.
+
+An advanced recovery policy targets a Bitcoin-enforced 90-day recovery and cancellation mechanism, subject to independent cryptographic validation.
+
+Personal recovery, guardian recovery and inheritance remain independent of MyPay, MyCloud and the device manufacturer.
+
+### Security by Design
+
+MyWallet minimizes quantum exposure, isolates signing operations and supports future cryptographic upgrades. Its hardware security and recovery mechanisms are subject to independent verification, while full quantum-resistant Bitcoin transactions depend on future Bitcoin consensus upgrades.
 
 ## Offline-First Navigation
 
