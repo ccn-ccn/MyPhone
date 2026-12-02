@@ -1,4 +1,3 @@
-<img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/87e7d338-8c9a-4fe8-bf89-fdcfe423895d" />
 # MyPhone
 
 **The world's first voice-orchestrated agentic smartphone.**
