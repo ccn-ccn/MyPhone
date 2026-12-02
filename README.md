@@ -98,8 +98,6 @@ MyPhone uses your Wi-Fi connection for all calls and messages. No carrier requir
 - **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
 - **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
 
----
-
 ## Secure Browser
 
 A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
@@ -113,6 +111,8 @@ A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
 | **Tracking**     | Extensive                          | Certificate pinning · HTTPS-only · no autoplay · no link previews |
 | **Breach scope** | Full OS access                     | Isolated in Linux VM · biometrics unreachable                     |
 | **MyPay**        | ---------                          | Secured by Linux VM                                               |
+
+---
 
 <img width="1536" height="1024" alt="0MYWALLET" src="https://github.com/user-attachments/assets/fae86c48-1b5b-4ef1-8647-c7f026b243a3" />
 
