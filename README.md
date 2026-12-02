@@ -64,43 +64,6 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 
 ---
 
-## MyWallet
-
-A hardware-isolated, self-custody Bitcoin vault designed to protect your wealth against advanced threats.
-
-MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
-
-### How It Works
-
-- **Hash-Protected Vaults** — Bitcoin rests behind hashed public keys using fresh native SegWit addresses, minimizing unnecessary public-key exposure.
-- **One-Time Keys** — Fresh receiving and change addresses prevent address reuse and minimize exposure to future quantum attacks.
-- **Quantum Defense** — ML-KEM-1024, ML-DSA-87 and SLH-DSA-256f protect supporting recovery and authentication systems, with a migration path to future Bitcoin-native quantum-resistant cryptography.
-- **Hardware-Isolated Signing** — The Qualcomm SPU, Infineon OPTIGA TPM and seL4 security architecture are designed to isolate private keys and transaction authorization from the untrusted operating system.
-- **Offline Signing** — Vault mode disables network connectivity through trusted hardware controls. Transactions are independently verified and signed offline, then broadcast only when authorized. Dedicated air-gapped signing is also supported as a design target.
-- **Three-Factor Authorization** — Face recognition, fingerprint and PIN through a trusted display and input path. No application, remote service or AI agent can independently authorize a spend.
-- **Tamper Resistance** — Verified boot, hardware-backed key protection, signed firmware, rollback protection and independent transaction verification.
-- **AI Isolation** — AI agents may prepare transaction proposals but have no access to private keys, recovery secrets or signing authority.
-
-### MyPay Black Integration
-
-The physical MyPay Black card features a secure QR or Data Matrix recipient credential, bridging cold Bitcoin storage and everyday spending.
-
-Scan the card, verify a fresh MyPay funding request, authorize the amount and sign inside MyWallet's offline vault. The signed transaction is subsequently broadcast to the Bitcoin network, with MyPay credited following the required confirmations.
-
-The card contains no private keys, recovery secrets or spending authority. Copying its barcode cannot authorize a transaction.
-
-### Social Recovery & Inheritance
-
-Lost your device? Optional social recovery uses Shamir's Secret Sharing (default 3-of-5), with individual shares protected using ML-KEM-1024 encryption.
-
-An advanced recovery policy targets a Bitcoin-enforced 90-day recovery and cancellation mechanism, subject to independent cryptographic validation.
-
-Personal recovery, guardian recovery and inheritance remain independent of MyPay, MyCloud and the device manufacturer.
-
-### Security by Design
-
-MyWallet minimizes quantum exposure, isolates signing operations and supports future cryptographic upgrades. Its hardware security and recovery mechanisms are subject to independent verification, while full quantum-resistant Bitcoin transactions depend on future Bitcoin consensus upgrades.
-
 ## Offline-First Navigation
 
 ```
@@ -165,6 +128,46 @@ MyPhone uses your Wi-Fi connection for all calls and messages. No carrier requir
 
 - **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
 - **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
+
+---
+
+
+## MyWallet
+
+A hardware-isolated, self-custody Bitcoin vault designed to protect your wealth against advanced threats.
+
+MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
+
+### How It Works
+
+- **Hash-Protected Vaults** — Bitcoin rests behind hashed public keys using fresh native SegWit addresses, minimizing unnecessary public-key exposure.
+- **One-Time Keys** — Fresh receiving and change addresses prevent address reuse and minimize exposure to future quantum attacks.
+- **Quantum Defense** — ML-KEM-1024, ML-DSA-87 and SLH-DSA-256f protect supporting recovery and authentication systems, with a migration path to future Bitcoin-native quantum-resistant cryptography.
+- **Hardware-Isolated Signing** — The Qualcomm SPU, Infineon OPTIGA TPM and seL4 security architecture are designed to isolate private keys and transaction authorization from the untrusted operating system.
+- **Offline Signing** — Vault mode disables network connectivity through trusted hardware controls. Transactions are independently verified and signed offline, then broadcast only when authorized. Dedicated air-gapped signing is also supported as a design target.
+- **Three-Factor Authorization** — Face recognition, fingerprint and PIN through a trusted display and input path. No application, remote service or AI agent can independently authorize a spend.
+- **Tamper Resistance** — Verified boot, hardware-backed key protection, signed firmware, rollback protection and independent transaction verification.
+- **AI Isolation** — AI agents may prepare transaction proposals but have no access to private keys, recovery secrets or signing authority.
+
+### MyPay Black Integration
+
+The physical MyPay Black card features a secure QR or Data Matrix recipient credential, bridging cold Bitcoin storage and everyday spending.
+
+Scan the card, verify a fresh MyPay funding request, authorize the amount and sign inside MyWallet's offline vault. The signed transaction is subsequently broadcast to the Bitcoin network, with MyPay credited following the required confirmations.
+
+The card contains no private keys, recovery secrets or spending authority. Copying its barcode cannot authorize a transaction.
+
+### Social Recovery & Inheritance
+
+Lost your device? Optional social recovery uses Shamir's Secret Sharing (default 3-of-5), with individual shares protected using ML-KEM-1024 encryption.
+
+An advanced recovery policy targets a Bitcoin-enforced 90-day recovery and cancellation mechanism, subject to independent cryptographic validation.
+
+Personal recovery, guardian recovery and inheritance remain independent of MyPay, MyCloud and the device manufacturer.
+
+### Security by Design
+
+MyWallet minimizes quantum exposure, isolates signing operations and supports future cryptographic upgrades. Its hardware security and recovery mechanisms are subject to independent verification, while full quantum-resistant Bitcoin transactions depend on future Bitcoin consensus upgrades.
 
 ---
 
