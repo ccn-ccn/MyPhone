@@ -7,7 +7,6 @@ MyPhone is a security-first mobile computing platform built from the ground up o
 <img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/2d9c950e-16c6-4364-aa2e-2549f5f63be4" />
 <!--<img width="1024" height="1024" alt="MyPhone" src="https://github.com/user-attachments/assets/94af0190-ab6d-4d56-bf38-d8abbd813f31" />-->
 
-
 ---
 
 ## Why MyPhone Exists
@@ -128,9 +127,6 @@ MyPhone uses your Wi-Fi connection for all calls and messages. No carrier requir
 
 - **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
 - **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
-
----
-
 
 ## MyWallet
 
