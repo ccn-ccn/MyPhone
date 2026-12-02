@@ -66,7 +66,7 @@ Every function on MyPhone is accessible by voice. The voice orchestrator runs en
 
 ## MyWallet
 
-A hardware-isolated, self-custody Bitcoin vault designed to protect your wealth against advanced AI-driven threats and emerging quantum computing risks — even when the operating system is compromised.
+A hardware-isolated, self-custody Bitcoin vault designed to protect your wealth against advanced threats.
 
 MyWallet uses a **Cold Vault / Hot Wallet (MyPay)** architecture. MyWallet protects your long-term Bitcoin holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
 
