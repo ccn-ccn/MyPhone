@@ -178,10 +178,10 @@ Battery:      4500mAh · 45W USB-C PD fast charge
 Connectivity: Wi-Fi 6E (802.11ax 6GHz) · Bluetooth 5 · GPS
 
 Form Factor Options: Flip Fold, Compact Tablet, Tablet PC
+
+Accessories:  Bose headphones · Protective case
 ```
 <!--
-Accessories:  Wi-Fi Direct headphones · protective case
-
 ---
 
 ## MyCloud Subscription
