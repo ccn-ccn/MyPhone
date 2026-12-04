@@ -173,7 +173,7 @@ Camera:       Front - 50MP Sony IMX766 · 3D structured-light face recognition
 
 Biometrics:   3D structured-light face + Qualcomm 3D Sonic Max ultrasonic fingerprint
 
-Battery:      4500mAh · 45W USB-C PD fast charge
+Battery:      5600 mAh · 45W USB-C PD fast charge
 
 Connectivity: Wi-Fi 6E (802.11ax 6GHz) · Bluetooth 5 · GPS
 
