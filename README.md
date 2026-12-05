@@ -4,7 +4,7 @@
 
 MyPhone is a security-first mobile computing platform built from the ground up on a formally verified microkernel. It is designed to resist advanced threats while remaining genuinely usable as a daily driver.
 
-<img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/2d9c950e-16c6-4364-aa2e-2549f5f63be4" />
+<img width="1663" height="946" alt="0MyOS1" src="https://github.com/user-attachments/assets/0c202f02-f538-4155-865d-97633832731b" />
 <!--<img width="1024" height="1024" alt="MyPhone" src="https://github.com/user-attachments/assets/94af0190-ab6d-4d56-bf38-d8abbd813f31" />-->
 
 ## Why MyPhone Exists
