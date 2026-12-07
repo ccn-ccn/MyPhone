@@ -100,7 +100,7 @@ A native touchscreen gaming controller built directly into MyOS.
 - Customizable game-specific control profiles.
 - Automatically appears when no physical controller is connected.
 
-### MyGameController
+### GamerOne Controller
 
 A premium telescopic gaming controller that securely holds MyPhone horizontally, transforming it into a dedicated handheld gaming console.
 
@@ -126,9 +126,6 @@ MyPhone can also function as a digital wireless controller for MyTV.
 
 Voice-operated game launching, multiplayer invitations, controller configuration and supported game-save management are integrated into MyOS.
 
-**Play anywhere. Connect instantly. Own your experience.**
-
-
 <!--
 Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gaming services.
 
@@ -139,11 +136,11 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 | **Cross-Device**   | RetroArch Netplay with a paired large-screen device. Controller input only — no video streaming. Session invitation via Matrix E2EE. |
 
 <img width="1536" height="1024" alt="controller_layout" src="https://github.com/user-attachments/assets/8c21d736-5842-45ba-be43-a96ce426fcab" />
-
 ---
 -->
-<img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
+
 <img width="1536" height="1024" alt="controller_layout_2" src="https://github.com/user-attachments/assets/230d445e-59eb-4628-91b7-df7c12291588" />
+<img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
 
 ## SIM-Free Telephony
 
@@ -233,7 +230,7 @@ Connectivity: Wi-Fi 6E (802.11ax 6GHz) · Bluetooth 5 · GPS
 
 Form Factor Options: Compact Tablet, Tablet PC
 
-Accessories:  Bose headphones · Protective case
+Accessories:  Bose headphones · Protective case · GamerOne controller
 ```
 <!--
 ---
