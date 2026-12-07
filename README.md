@@ -77,7 +77,7 @@ A unified offline library covering every media type in a single voice-searchable
 
 ## Gaming
 
-MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional MyGameController physical controller.
+MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional GamerOne physical controller.
 
 ### Gaming Modes
 
@@ -100,7 +100,7 @@ A native touchscreen gaming controller built directly into MyOS.
 - Customizable game-specific control profiles.
 - Automatically appears when no physical controller is connected.
 
-### GamerOne Controller
+### Physical Controller
 
 A premium telescopic gaming controller that securely holds MyPhone horizontally, transforming it into a dedicated handheld gaming console.
 
