@@ -77,6 +77,8 @@ A unified offline library covering every media type in a single voice-searchable
 
 ## Gaming
 
+<img width="1768" height="923" alt="image" src="https://github.com/user-attachments/assets/708e8123-3cce-47db-aaad-cfc9a6407ecb" />
+
 MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional GamerOne physical controller. 
 
 | Mode    | How it works |
@@ -128,10 +130,10 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 <img width="1536" height="1024" alt="controller_layout_2" src="https://github.com/user-attachments/assets/230d445e-59eb-4628-91b7-df7c12291588" />
 
 ---
--->
-<img width="831" height="461" alt="Screenshot From 2026-12-07 13-25-58" src="https://github.com/user-attachments/assets/3236150e-45ad-4fb1-ab3a-ff8cec1477b1" />
 
+<img width="831" height="461" alt="Screenshot From 2026-12-07 13-25-58" src="https://github.com/user-attachments/assets/3236150e-45ad-4fb1-ab3a-ff8cec1477b1" />
 <img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
+-->
 
 ## SIM-Free Telephony
 
