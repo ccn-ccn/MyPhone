@@ -330,3 +330,6 @@ Accesories:
 ```
 -->
 
+---
+
+**Built with ❤️ for creators, powered by blockchain technology, designed for the Future of technology**
