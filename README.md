@@ -77,9 +77,9 @@ A unified offline library covering every media type in a single voice-searchable
 
 ## Gaming
 
-<img width="1765" height="918" alt="Screenshot From 2026-12-07 13-58-16" src="https://github.com/user-attachments/assets/63f5cf88-ae55-4580-a156-d3899bdf93aa" />
-
 MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional GamerOne physical controller. 
+
+<img width="1765" height="918" alt="Screenshot From 2026-12-07 13-58-16" src="https://github.com/user-attachments/assets/63f5cf88-ae55-4580-a156-d3899bdf93aa" />
 
 | Mode    | How it works |
 |---------|--------------|
