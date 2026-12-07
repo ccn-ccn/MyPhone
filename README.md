@@ -39,6 +39,27 @@ MyPhone treats the application layer as permanently compromised. Biometric templ
 | **3-Factor Authentication** | Face + fingerprint + pin                 | All three factors verified inside the SPU. Nothing passes through the OS.                 |
 <!--| **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |-->
 
+## SIM-Free Telephony
+
+MyPhone uses your Wi-Fi connection for all calls and messages. No carrier required.
+
+- **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
+- **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
+
+## Secure Browser
+
+A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
+
+|                  | Standard browser                   | MyPhone browser                                                   |
+|------------------|------------------------------------|-------------------------------------------------------------------|
+| **JIT engine**   | Enabled (JIT spray attack surface) | Disabled by default · allowlist-based                             |
+| **WebGL**        | Enabled                            | Disabled by default                                               |
+| **DNS**          | Plaintext                          | DNS-over-HTTPS + Encrypted Client Hello                           |
+| **WebRTC**       | IP leak risk                       | IP leak prevention enforced                                       |
+| **Tracking**     | Extensive                          | Certificate pinning · HTTPS-only · no autoplay · no link previews |
+| **Breach scope** | Full OS access                     | Isolated in Linux VM · biometrics unreachable                     |
+| **MyPay**        | ---------                          | Secured by Linux VM                                               |
+
 ## Voice Orchestration
 
 Every function on MyPhone is accessible by voice. The voice orchestrator runs entirely on-device.
@@ -134,27 +155,6 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 <img width="831" height="461" alt="Screenshot From 2026-12-07 13-25-58" src="https://github.com/user-attachments/assets/3236150e-45ad-4fb1-ab3a-ff8cec1477b1" />
 <img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
 -->
-
-## SIM-Free Telephony
-
-MyPhone uses your Wi-Fi connection for all calls and messages. No carrier required.
-
-- **Primary number** — A Telnyx mobile-classified number. Treated as wireless by carrier databases. E911 with dynamic GPS location. TLS + SRTP encrypted to the Telnyx backbone.
-- **MyPhone-to-MyPhone** — Calls and messages route automatically via Matrix E2EE. Zero PSTN exposure.
-
-## Secure Browser
-
-A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
-
-|                  | Standard browser                   | MyPhone browser                                                   |
-|------------------|------------------------------------|-------------------------------------------------------------------|
-| **JIT engine**   | Enabled (JIT spray attack surface) | Disabled by default · allowlist-based                             |
-| **WebGL**        | Enabled                            | Disabled by default                                               |
-| **DNS**          | Plaintext                          | DNS-over-HTTPS + Encrypted Client Hello                           |
-| **WebRTC**       | IP leak risk                       | IP leak prevention enforced                                       |
-| **Tracking**     | Extensive                          | Certificate pinning · HTTPS-only · no autoplay · no link previews |
-| **Breach scope** | Full OS access                     | Isolated in Linux VM · biometrics unreachable                     |
-| **MyPay**        | ---------                          | Secured by Linux VM                                               |
 
 ---
 
