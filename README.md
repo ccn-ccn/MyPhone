@@ -158,13 +158,13 @@ A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
 
 ---
 
-<img width="1536" height="1024" alt="0MYWALLET" src="https://github.com/user-attachments/assets/fae86c48-1b5b-4ef1-8647-c7f026b243a3" />
-
 ## MyWallet + MyPay
 
 A hardware-isolated, self-custody crypto vault designed to protect your wealth against advanced threats.
 
 MyWallet uses a **Cold Vault / Hot Wallet** architecture. MyWallet protects your long-term Bitcoin and crypto holdings, while MyPay provides everyday spending, payments and financial services. Neither MyPay, MyCloud nor any third party controls your vault keys.
+
+<img width="1536" height="1024" alt="0MYWALLET" src="https://github.com/user-attachments/assets/fae86c48-1b5b-4ef1-8647-c7f026b243a3" />
 
 ### How It Works
 
