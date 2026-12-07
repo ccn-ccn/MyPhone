@@ -37,7 +37,7 @@ MyPhone treats the application layer as permanently compromised. Biometric templ
 | **Hypervisor isolation**    | seL4 as Type-1 hypervisor                | Security compartments (biometrics) provably isolated from the Linux VM.                   |
 | **No baseband**             | No integrated modem in v1                | Entire baseband attack surface eliminated. All voice over SIP/Matrix on Wi-Fi.            |
 | **3-Factor Authentication** | Face + fingerprint + pin                 | All three factors verified inside the SPU. Nothing passes through the OS.                 |
-<!--| **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |-->
+| **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |
 
 ## SIM-Free Telephony
 
@@ -156,8 +156,6 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 <img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
 -->
 
----
-
 ## MyWallet + MyPay
 
 A hardware-isolated, self-custody crypto vault designed to protect your wealth against advanced threats.
@@ -196,8 +194,6 @@ Personal recovery, guardian recovery and inheritance remain independent of MyPay
 ### Security by Design
 
 MyWallet minimizes quantum exposure, isolates signing operations and supports future cryptographic upgrades. Its hardware security and recovery mechanisms are subject to independent verification, while full quantum-resistant Bitcoin transactions depend on future Bitcoin consensus upgrades.
-
----
 
 ## Tech Specs
 
