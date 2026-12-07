@@ -100,7 +100,7 @@ A native touchscreen gaming controller built directly into MyOS.
 
 ### Physical Controller
 
-A premium telescopic gaming controller that securely holds MyPhone horizontally, transforming it into a dedicated handheld gaming console.
+A telescopic gaming controller that securely holds MyPhone horizontally, transforming it into a handheld gaming console.
 
 | Component | Specification |
 |---|---|
