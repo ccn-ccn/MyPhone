@@ -77,7 +77,8 @@ A unified offline library covering every media type in a single voice-searchable
 
 ## Gaming
 
-MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional GamerOne physical controller.
+MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional GamerOne physical controller. Play on MyPhone, continue on your tablet or move to the large screen with MyTV, using synchronized saves where supported. MyPhone can also function as a digital wireless controller for MyTV. Voice-operated game launching, multiplayer invitations, controller configuration and supported game-save management are integrated into MyOS.
+
 
 ### Gaming Modes
 
@@ -117,15 +118,6 @@ A premium telescopic gaming controller that securely holds MyPhone horizontally,
 | Finish | Obsidian Black / Titanium Silver |
 | Compatibility | MyPhone, Compact Tablet, Tablet PC and MyTV |
 | Firmware | Signed firmware, no telemetry, standard HID protocols |
-
-### One Gaming Ecosystem
-
-Play on MyPhone, continue on your tablet or move to the large screen with MyTV, using synchronized saves where supported.
-
-MyPhone can also function as a digital wireless controller for MyTV.
-
-Voice-operated game launching, multiplayer invitations, controller configuration and supported game-save management are integrated into MyOS.
-
 <!--
 Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gaming services.
 
