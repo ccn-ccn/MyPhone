@@ -77,6 +77,59 @@ A unified offline library covering every media type in a single voice-searchable
 
 ## Gaming
 
+MyPhone transforms into a dedicated handheld gaming console through an integrated digital controller or the optional MyGameController physical controller.
+
+### Gaming Modes
+
+| Mode | How it works |
+|---|---|
+| Solo Retro | On-device retro emulation via RetroArch. Landscape lock, digital controller, physical controller support and performance mode. |
+| Phone-to-Phone | Local peer-to-peer multiplayer over Wi-Fi Direct. Target support for up to 8 players, depending on the game. Encrypted communication without internet access. |
+| Cross-Device | RetroArch Netplay across MyPhone, Compact Tablet, Tablet PC and MyTV. Each device renders the game locally, synchronizing gameplay inputs and state rather than streaming video. Session invitations via Matrix E2EE. |
+
+### Digital Controller
+
+A native touchscreen gaming controller built directly into MyOS.
+
+- Dual virtual analog joysticks.
+- Precision directional pad.
+- A, B, X, Y action buttons.
+- L1/L2 and R1/R2 shoulder controls.
+- Multitouch and haptic feedback.
+- Adjustable opacity, positioning and button size.
+- Customizable game-specific control profiles.
+- Automatically appears when no physical controller is connected.
+
+### MyGameController
+
+A premium telescopic gaming controller that securely holds MyPhone horizontally, transforming it into a dedicated handheld gaming console.
+
+| Component | Specification |
+|---|---|
+| Connection | Direct USB-C + Bluetooth LE |
+| Joysticks | Dual Hall-effect analog sticks |
+| Triggers | Hall-effect analog L2/R2 |
+| Controls | D-pad, ABXY, L1/R1, programmable rear buttons |
+| Haptics | Dual vibration actuators |
+| Charging | USB-C PD passthrough |
+| Audio | 3.5mm headphone output |
+| Design | Ergonomic grips, telescopic aluminum bridge |
+| Finish | Obsidian Black / Titanium Silver |
+| Compatibility | MyPhone, Compact Tablet, Tablet PC and MyTV |
+| Firmware | Signed firmware, no telemetry, standard HID protocols |
+
+### One Gaming Ecosystem
+
+Play on MyPhone, continue on your tablet or move to the large screen with MyTV, using synchronized saves where supported.
+
+MyPhone can also function as a digital wireless controller for MyTV.
+
+Voice-operated game launching, multiplayer invitations, controller configuration and supported game-save management are integrated into MyOS.
+
+**Play anywhere. Connect instantly. Own your experience.**
+
+
+<!--
 Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gaming services.
 
 | Mode               | How it works                                                                                                                         |
@@ -84,7 +137,7 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 | **Solo Retro**     | On-device retro emulation from a built-in library. Landscape lock, controller overlay, performance mode.                             |
 | **Phone-to-Phone** | P2P mesh via Wi-Fi Direct. Up to 8 players. AES-256-GCM encrypted. No internet required.                                             |
 | **Cross-Device**   | RetroArch Netplay with a paired large-screen device. Controller input only — no video streaming. Session invitation via Matrix E2EE. |
-<!--
+
 <img width="1536" height="1024" alt="controller_layout" src="https://github.com/user-attachments/assets/8c21d736-5842-45ba-be43-a96ce426fcab" />
 
 ---
