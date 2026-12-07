@@ -81,8 +81,8 @@ MyPhone transforms into a dedicated handheld gaming console through an integrate
 
 ### Gaming Modes
 
-| Mode | How it works |
-|---|---|
+| Mode    | How it works |
+|---------|--------------|
 | Solo Retro | On-device retro emulation via RetroArch. Landscape lock, digital controller, physical controller support and performance mode. |
 | Phone to Phone | Local peer-to-peer multiplayer over Wi-Fi Direct. Target support for up to 8 players, depending on the game. Encrypted communication without internet access. |
 | Cross Device | RetroArch Netplay across MyPhone, Compact Tablet, Tablet PC and MyTV. Each device renders the game locally, synchronizing gameplay inputs and state rather than streaming video. Session invitations via Matrix E2EE. |
