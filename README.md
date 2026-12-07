@@ -174,9 +174,9 @@ MyWallet uses a **Cold Vault / Hot Wallet** architecture. MyWallet protects your
 - **Tamper Resistance** — Verified boot, hardware-backed key protection, signed firmware, rollback protection and independent transaction verification.
 - **AI Isolation** — AI agents may prepare transaction proposals but have no access to private keys, recovery secrets or signing authority.
 
-### MyPay Black Integration
+### MyPay Integration
 
-The physical MyPay Black card features a secure QR or Data Matrix recipient credential, bridging cold Bitcoin storage and everyday spending.
+The physical MyPay card features a secure QR or Data Matrix recipient credential, bridging cold Bitcoin storage and everyday spending.
 
 Scan the card, verify a fresh MyPay funding request, authorize the amount and sign inside MyWallet's offline vault. The signed transaction is subsequently broadcast to the Bitcoin network, with MyPay credited following the required confirmations.
 
