@@ -35,7 +35,7 @@ MyPhone treats the application layer as permanently compromised. Biometric templ
 | **Hardware root of trust**  | Qualcomm SPU + Infineon OPTIGA TPM EAL4+ | Keys never leave secure silicon. Dual-chip redundancy. Post-quantum firmware update path. |
 | **Microkernel**             | seL4 (~10K lines)                        | Mathematical proof of memory isolation and access control. AArch64 proof completed 2024.  |
 | **Hypervisor isolation**    | seL4 as Type-1 hypervisor                | Security compartments (biometrics) provably isolated from the Linux VM.                   |
-| **No baseband**             | No integrated modem in v1                | Entire baseband attack surface eliminated. All voice over SIP/Matrix on Wi-Fi.            |
+<!--| **No baseband**             | No integrated modem in v1                | Entire baseband attack surface eliminated. All voice over SIP/Matrix on Wi-Fi.            |-->
 | **3-Factor Authentication** | Face + fingerprint + pin                 | All three factors verified inside the SPU. Nothing passes through the OS.                 |
 | **KYC device binding**      | Socure Predictive DocV                   | Only the identity-verified purchaser can activate the physical device.                    |
 
