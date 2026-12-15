@@ -20,7 +20,7 @@ From zero to practical invulnerability.
 The seL4 microkernel at the core of MyPhone carries a mathematical proof of memory isolation and access control. Security-critical services run in isolated compartments that a compromised application layer cannot reach.
 
 ```
-🌐 Global Compatibility  |   🧠 Agent Orchestrator (Muse, Astra, Opus, Sonar, Gemini)
+🌐 Global Compatibility  |   🧠 Agent Orchestrator (First to Pay)
 📵 Offline-First         |   📡 Navigate anywhere with GPS + preloaded vector tiles
 🛠️ Repairable Design     |   📞 Encrypted Wi-Fi Calling & Messaging
 🆓 No Telemetry          |   🛡️ State-of-the-Art Threat Resistance
