@@ -154,7 +154,7 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 
 <img width="831" height="461" alt="Screenshot From 2026-12-07 13-25-58" src="https://github.com/user-attachments/assets/3236150e-45ad-4fb1-ab3a-ff8cec1477b1" />
 <img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
--->
+
 
 ## MyWallet + MyPay
 
@@ -194,7 +194,7 @@ Personal recovery, guardian recovery and inheritance remain independent of MyPay
 ### Security by Design
 
 MyWallet minimizes quantum exposure, isolates signing operations and supports future cryptographic upgrades. Its hardware security and recovery mechanisms are subject to independent verification, while full quantum-resistant Bitcoin transactions depend on future Bitcoin consensus upgrades.
-
+-->
 ## Tech Specs
 
 ```yaml
