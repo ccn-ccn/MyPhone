@@ -58,7 +58,6 @@ A hardened Firefox ESR fork following the GrapheneOS/Vanadium model.
 | **WebRTC**       | IP leak risk                       | IP leak prevention enforced                                       |
 | **Tracking**     | Extensive                          | Certificate pinning · HTTPS-only · no autoplay · no link previews |
 | **Breach scope** | Full OS access                     | Isolated in Linux VM · biometrics unreachable                     |
-| **MyPay**        | ---------                          | Secured by Linux VM                                               |
 
 ## Voice Orchestration
 
