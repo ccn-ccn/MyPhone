@@ -205,7 +205,7 @@ Scan the card, verify a fresh MyPay funding request, authorize the amount and si
 
 The card contains no private keys, recovery secrets or spending authority. Copying its barcode cannot authorize a transaction.
 
-<img width="1671" height="941" alt="0MYPAY25" src="https://github.com/user-attachments/assets/9170ac32-75d6-411f-b3e1-7e82f8182716" />
+<img width="1670" height="941" alt="0MYPAY24" src="https://github.com/user-attachments/assets/4a3e32ea-e4ce-4f1f-a980-4928f6e3b8b1" />
 
 ## Tech Specs
 
