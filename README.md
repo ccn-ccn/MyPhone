@@ -193,7 +193,7 @@ Personal recovery, guardian recovery and inheritance remain independent of MyPay
 ### Security by Design
 
 MyWallet minimizes quantum exposure, isolates signing operations and supports future cryptographic upgrades. Its hardware security and recovery mechanisms are subject to independent verification, while full quantum-resistant Bitcoin transactions depend on future Bitcoin consensus upgrades.
-
+<!--
 ## MyPay
 
 MyPay provides everyday spending, payments and financial services. 
@@ -203,7 +203,7 @@ The physical MyPay card features a secure QR, bridging Bitcoin storage and every
 Scan the card, verify a fresh MyPay funding request, authorize the amount and sign inside offline vault. The signed transaction is subsequently broadcast to the Bitcoin network, with MyPay credited following the required confirmations.
 
 The card contains no private keys, recovery secrets or spending authority. Copying its barcode cannot authorize a transaction.
-
+-->
 <img width="1671" height="941" alt="0MYPAY28" src="https://github.com/user-attachments/assets/c75a14b3-8827-494c-bc73-d8739775d642" />
 
 ## Tech Specs
