@@ -154,7 +154,7 @@ Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gam
 <img width="831" height="461" alt="Screenshot From 2026-12-07 13-25-58" src="https://github.com/user-attachments/assets/3236150e-45ad-4fb1-ab3a-ff8cec1477b1" />
 <img width="1195" height="791" alt="Screenshot From 2026-12-07 08-55-31" src="https://github.com/user-attachments/assets/742f1ac2-b067-407d-8b17-41555b10584e" />
 
--->
+
 ## MyWallet + MyPay
 
 A hardware-isolated, self-custody crypto vault designed to protect your wealth against advanced threats.
@@ -203,9 +203,9 @@ The physical MyPay card features a secure QR, bridging Bitcoin storage and every
 Scan the card, verify a fresh MyPay funding request, authorize the amount and sign inside offline vault. The signed transaction is subsequently broadcast to the Bitcoin network, with MyPay credited following the required confirmations.
 
 The card contains no private keys, recovery secrets or spending authority. Copying its barcode cannot authorize a transaction.
--->
-<img width="1671" height="941" alt="0MYPAY28" src="https://github.com/user-attachments/assets/c75a14b3-8827-494c-bc73-d8739775d642" />
 
+<img width="1671" height="941" alt="0MYPAY28" src="https://github.com/user-attachments/assets/c75a14b3-8827-494c-bc73-d8739775d642" />
+-->
 ## Tech Specs
 
 ```yaml
