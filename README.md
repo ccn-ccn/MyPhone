@@ -137,6 +137,9 @@ A telescopic gaming controller that securely holds MyPhone horizontally, transfo
 | Finish | Obsidian Black / Titanium Silver |
 | Compatibility | MyPhone, Compact Tablet, Tablet PC and MyTV |
 | Firmware | Signed firmware, no telemetry, standard HID protocols |
+
+<img width="1672" height="941" alt="0ART_GHOSTEXODUS6" src="https://github.com/user-attachments/assets/d1ed13d4-13b4-424f-be3c-acf041fd0c83" />
+
 <!--
 Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gaming services.
 
