@@ -139,6 +139,7 @@ A telescopic gaming controller that securely holds MyPhone horizontally, transfo
 | Firmware | Signed firmware, no telemetry, standard HID protocols |
 
 <img width="1672" height="941" alt="0ART_GHOSTEXODUS6" src="https://github.com/user-attachments/assets/d1ed13d4-13b4-424f-be3c-acf041fd0c83" />
+<img width="1672" height="941" alt="0ART_GHOSTEXODUS2" src="https://github.com/user-attachments/assets/28ebcbe6-fbac-4855-9437-fcbc87d4dc00" />
 
 <!--
 Three non-overlapping gaming modes. No third-party gaming accounts. No cloud gaming services.
