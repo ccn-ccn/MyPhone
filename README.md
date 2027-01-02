@@ -138,13 +138,13 @@ A telescopic gaming controller that securely holds MyPhone horizontally, transfo
 | Compatibility | MyPhone, Compact Tablet, Tablet PC and MyTV |
 | Firmware | Signed firmware, no telemetry, standard HID protocols |
 
+<img width="1672" height="941" alt="0ART_GHOSTEXODUS21" src="https://github.com/user-attachments/assets/d8f85eec-4603-48c1-acb5-e5fa54a431ae" />
 <img width="1672" height="941" alt="0ART_GHOSTEXODUS6" src="https://github.com/user-attachments/assets/d1ed13d4-13b4-424f-be3c-acf041fd0c83" />
 <img width="1672" height="941" alt="0ART_GHOSTEXODUS2" src="https://github.com/user-attachments/assets/28ebcbe6-fbac-4855-9437-fcbc87d4dc00" />
 <img width="1442" height="1091" alt="0ART_GHOSTEXODUS7" src="https://github.com/user-attachments/assets/0909406d-dc52-4833-936a-2f564f92a8f6" />
 <img width="1447" height="1087" alt="0ART_GHOSTEXODUS16" src="https://github.com/user-attachments/assets/7a056ed8-d893-40bc-964b-3627a03e366b" />
 <img width="1671" height="941" alt="0ART_GHOSTEXODUS10" src="https://github.com/user-attachments/assets/a85d3d88-82e5-4032-af7d-bff431333bbb" />
 <img width="1768" height="889" alt="0ART_GHOSTEXODUS12" src="https://github.com/user-attachments/assets/9eae8003-3fcb-496f-8881-7a9b1458c772" />
-<img width="1672" height="941" alt="0ART_GHOSTEXODUS20" src="https://github.com/user-attachments/assets/701d8038-cac3-4416-87f5-5a4a26112282" />
 <img width="1671" height="941" alt="0ART_GHOSTEXODUS9" src="https://github.com/user-attachments/assets/246ea301-0fe0-4aab-bdba-7aaacabea5ce" />
 
 <!--
